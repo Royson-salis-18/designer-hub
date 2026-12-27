@@ -1,31 +1,35 @@
-# Designer Hub Website
+# Designer Hub (`designer-hub`)
 
-Multi-page static website for a freelance design and development agency (`index.html`, `about.html`, `services.html`, `contact.html`, `login.html`, `frontend.html`, `backend.html`, `fullstack.html`).
+Multi-page static website for a freelance design and web development studio (**Design hub**), with dedicated pages for services, frontend/backend/fullstack specializations, UI/UX, client login, and contact.
 
-**Tech Stack:** HTML5, CSS3, Font Awesome
+---
 
-## How to Run
+## Preview
 
-Open `index.html` in any web browser.
+![Design Hub Preview](docs/screenshots/preview.png)
 
-## Project Files
+---
 
-- `2i.jpg`
-- `3i.jpg`
-- `4i.jpg`
-- `6i.jpg`
-- `7i.jpg`
-- `about.html`
-- `backend.html`
-- `car.mp4`
-- `contact.html`
-- `fotor-ai-20230721112020.jpg`
-- `frontend.html`
-- `fullstack.html`
-- `index.html`
-- `login.html`
-- `services.html`
-- `style.css`
-- `texture-1668079.jpg`
-- `ui-ux.html`
-- `web-designer.html`
+## Use Case & Pages
+
+- **Home & Agency Overview**: [`index.html`](index.html)
+- **About & Services**: [`about.html`](about.html), [`services.html`](services.html)
+- **Service Specializations**: [`frontend.html`](frontend.html), [`backend.html`](backend.html), [`fullstack.html`](fullstack.html), [`ui-ux.html`](ui-ux.html), [`web-designer.html`](web-designer.html)
+- **Contact & Portal**: [`contact.html`](contact.html), [`login.html`](login.html)
+
+---
+
+## Tech Stack
+
+- HTML5, CSS3 ([`style.css`](style.css)), Font Awesome, MP4 hero media ([`car.mp4`](car.mp4))
+
+---
+
+## Setup & Usage
+
+```bash
+git clone https://github.com/Royson-salis-18/designer-hub.git
+cd designer-hub
+python3 -m http.server 8080
+# Open http://localhost:8080/
+```
