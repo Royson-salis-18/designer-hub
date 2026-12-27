@@ -2,6 +2,13 @@
 
 Multi-page static website for a freelance design and web development studio (**Design hub**), with dedicated pages for services, frontend/backend/fullstack specializations, UI/UX, client login, and contact.
 
+
+## Real-World Application & Why It Exists
+
+Independent web agencies and freelance studios need a clear multi-page storefront that separates UI/UX, frontend, backend, and full-stack service offerings for prospective clients.
+
+- **Problem solved**: Gives clients dedicated landing pages per service track alongside direct inquiry and portal entry points.
+
 ---
 
 ## Preview
